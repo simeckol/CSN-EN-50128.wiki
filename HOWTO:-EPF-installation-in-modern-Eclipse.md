@@ -1,4 +1,4 @@
-The "original" EPF tool (https://www.eclipse.org/epf/downloads/tool/epf1.5.0_downloads.php) is based on Eclipse 4.2.2 (Juno) from 2012, i.e. very old platform.
+The "original" EPF tool (https://www.eclipse.org/epf/downloads/tool/epf1.5.0_downloads.php) is based on Eclipse 4.2.2 (Juno) from 2012, i.e. very old platform which has troubles running on newer JDKs.
 
 To install on newer Eclipse platforms, I used the info in Eclipse Bugzilla reports https://bugs.eclipse.org/bugs/show_bug.cgi?id=340143 and https://bugs.eclipse.org/bugs/show_bug.cgi?id=539204 that the EPF actualy has a p2 repository at 
 http://download.eclipse.org/technology/epf/composer/p2release/EPF-p2Repo-1.5.2/ .  
